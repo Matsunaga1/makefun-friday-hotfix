@@ -6,7 +6,7 @@ hotfix - to /output/entry.txt.
 
 import os
 
-LINE = "fix(prod): retry bug double-charged customers; patched at 17:00, Friday saved"
+LINE = "fix(prod): payment retries double-charged customers; patched 17:00, weekend restored"
 
 
 def main() -> None:
